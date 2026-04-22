@@ -1,0 +1,20 @@
+.forSummery {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-left: 20px;
+}
+
+.main{
+    background-color: #fff;
+    border-radius: 30px;
+
+}
+
+@media only screen and (min-width: 1480px) {
+    .main{
+        display: flex;
+        flex-direction: row;
+        width: 705px;
+    }
+}

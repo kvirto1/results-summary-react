@@ -1,0 +1,76 @@
+.starter{
+    background-image: linear-gradient(to bottom, #75f, #6943ff, #2f2ce9);
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    padding: 24px 50px 40px 50px;
+}
+
+.yourResult{
+    font-size: 18px;
+    color: #cac9ff;
+    font-weight: bold;
+}
+
+.inCircle{
+    display: flex;
+    flex-direction: column;
+    background-image: linear-gradient(to bottom, #4d21c9, rgba(63, 33, 201, 0.64) 33%, rgba(37, 33, 201, 0) 67%, rgba(37, 33, 201, 0) 67%);
+    border-radius: 180px;
+    width: 120px;
+    height: 120px;
+}
+
+.minNumber{
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.29;
+    color: #fff;
+}
+
+.maxNumber{
+    opacity: 0.52;
+    font-size: 16px;
+    font-weight: bold;
+    color: #cac9ff;
+}
+
+.great{
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.description{
+    font-size: 16px;
+    font-weight: 500;
+    color: #cac9ff;
+    width: 250px;
+}
+
+@media only screen and (min-width: 1480px) {
+   .inCircle{
+    width: 200px;
+    height: 200px;
+    padding-top: 43px;
+   }
+
+    .minNumber{
+        font-size: 72px;
+        line-height: 1;
+   }
+
+   .maxNumber{
+    font-size: 18px;
+   }
+
+   .great{
+    font-size: 32px;
+   }
+   .description{
+    font-size: 18px;
+   }
+}

@@ -1,0 +1,67 @@
+.box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 315px;
+    height: 56px;
+    padding: 0 16px 0 16px;
+    border-radius: 12px;
+}
+
+.forRow{
+    display: flex;
+    flex-direction: row;
+}
+
+.rateNum{
+    font-size: 16px;
+    font-weight: bold;
+    color: #303b59;
+}
+
+.maxRateNum{
+    opacity: 0.5;
+    font-size: 16px;
+    font-weight: bold;
+    color: #303b59;
+}
+
+h3{
+    margin-left: 12px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.red h3{
+    color: #f55;
+}
+
+.red{
+    background-color: #fff7f7;
+}
+
+.yellow h3{
+    color: #ffb21e;
+}
+
+.yellow{
+    background-color: #fffcf4;
+}
+
+.green h3{
+    color: #00bb8f;
+}
+
+.green{
+    background-color: #f3fcfa;
+}
+
+.blue h3{
+    color: #1125d6;
+}
+
+.blue{
+    background-color: #f4f5fd;
+}
+
